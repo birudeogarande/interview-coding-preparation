@@ -1,14 +1,12 @@
 package com.saatvik.app;
 
-import java.util.function.Consumer;
-import java.util.function.Function;
-import java.util.function.Predicate;
-import java.util.function.Supplier;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.function.*;
 import java.util.stream.Stream;
 
 public class StreamDemo {
     public static void main(String[] args) {
-
         Supplier<String> supplier = ()-> "Hello Stream";
         Consumer<String> consumer= System.out::println;
         Function<Integer, String> function = String::valueOf;
@@ -21,5 +19,8 @@ public class StreamDemo {
                 .filter(predicate)
                 .map(function)
                 .forEach(consumer);
+
+
     }
+
 }
