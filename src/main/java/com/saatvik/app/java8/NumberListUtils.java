@@ -7,7 +7,7 @@ import java.util.function.Function;
 import java.util.stream.Collectors;
 import java.util.stream.IntStream;
 
-public class FindEvenNumber {
+public class NumberListUtils {
     public static void main(String[] args) {
 //        getAllEvenNumber();
 //        getNumberWhichStartsWithOne();
@@ -15,12 +15,18 @@ public class FindEvenNumber {
 //        findDuplicateElementsGivenList(myList);
 //        List<Integer> myList = Arrays.asList(10,15,8,49,25,98,98,32,15);
 //        findTheFirstElementsOfList(myList);
-//        String input = "Java articles are Awesome";
-//        findFirstNonRepeatedChar(input);
+        String input = "Java articles are Awesome";
+        findFirstNonRepeatedChar(input);
         int[] arr = {1,2,3};
         boolean isDuplicate = containsDuplicate(arr);
         System.out.println(!isDuplicate);
     }
+
+    /**
+     * This method checks whether the given array contains duplicate elements or not.
+     * @param arr - integer array
+     * @return true if the array contains duplicate elements, false otherwise.
+     */
 
     public static boolean containsDuplicate(int[] arr) {
         return IntStream.of(arr)
@@ -28,6 +34,11 @@ public class FindEvenNumber {
                 .count() == arr.length;
     }
 
+
+    /**
+     * This method finds the first non-repeated character in a given string.
+      * @param input
+     */
         private static void findFirstNonRepeatedChar(String input) {
         input.chars()
                 .mapToObj(c->(char)c)

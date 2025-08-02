@@ -1,6 +1,7 @@
 package com.saatvik.app;
 
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.List;
 import java.util.function.*;
 import java.util.stream.Stream;
@@ -20,6 +21,12 @@ public class StreamDemo {
                 .map(function)
                 .forEach(consumer);
 
+        System.out.println(getFirstName("John K"));
+        System.out.println(getFirstName("Gita K"));
+    }
+
+     static String getFirstName(String fullName){
+       return Arrays.stream(fullName.split(" ")).findAny().orElseThrow();
 
     }
 
